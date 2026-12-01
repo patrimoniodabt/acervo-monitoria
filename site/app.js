@@ -3,6 +3,7 @@
   "use strict";
 
   const dados = window.ACERVO;
+  const ENVIAR = "https://forms.gle/Q8jqydA56zLxZvwE6";
   const main = document.getElementById("conteudo");
   const regua = document.getElementById("regua");
   const campoBusca = document.getElementById("campo-busca");
@@ -249,7 +250,7 @@
 
     const corpo = d.itens.length
       ? ordem.map((g) => `${g ? `<h3>${esc(g)}</h3>` : ""}<ul class="itens">${grupos.get(g).map((it) => linhaItem(it)).join("")}</ul>`).join("")
-      : `<div class="vazio"><p>Ainda não há material desta disciplina.</p><p>Quando os monitores colocarem arquivos na pasta do Drive, eles aparecem aqui na próxima atualização.</p></div>`;
+      : `<div class="vazio"><p>Ainda não há material desta disciplina.</p><p>Tem resumo, questões ou vídeo desta disciplina? <a href="${ENVIAR}" target="_blank" rel="noopener">Envie seu material</a> para a monitoria.</p></div>`;
 
     return `${trilha([["Início", "#/"], [nomeSecao(d.secao), `#/p/${d.secao.id}`], [d.nome]])}
       <h1>${esc(d.nome)}</h1>

@@ -51,6 +51,13 @@ mark { background: linear-gradient(transparent 12%, var(--marca) 12%, var(--marc
   padding: .65rem 1rem .65rem 2.4rem;
   font: inherit; font-size: .95rem; background: #F4F7F5; color: var(--tinta);
 }
+.enviar {
+  flex: none; text-decoration: none; font-weight: 650; font-size: .92rem;
+  background: var(--marca); color: var(--tinta);
+  border-radius: 999px; padding: .6rem 1.1rem; white-space: nowrap;
+}
+.enviar:hover { background: #F7E486; }
+.enviar:focus-visible { outline-color: #fff; }
 .busca input:focus-visible { outline: 3px solid var(--marca); outline-offset: 1px; }
 
 /* ---------------------------------------------------------------- régua */
@@ -201,7 +208,8 @@ h3 { font-size: 1rem; font-weight: 650; margin: 1.5rem 0 .5rem; color: var(--tin
 /* ---------------------------------------------------------------- celular */
 @media (max-width: 760px) {
   .topo { flex-wrap: wrap; gap: .75rem; position: static; }
-  .busca { max-width: none; flex-basis: 100%; }
+  .busca { max-width: none; flex-basis: 100%; order: 3; }
+  .enviar { margin-left: auto; padding: .45rem .9rem; font-size: .85rem; }
   .corpo { grid-template-columns: 1fr; }
   .regua {
     position: sticky; top: 0; z-index: 4; background: var(--papel);
