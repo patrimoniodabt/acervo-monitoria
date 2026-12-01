@@ -33,6 +33,8 @@
   /* ------------------------------------------------------------ índice */
   const ehPeriodo = (nome) => /^\s*\d+\s*º?\s*per[ií]odo/i.test(nome);
   const numPeriodo = (nome) => (nome.match(/\d+/) || [""])[0];
+  // tira o sufixo de turma do Drive: "Anatomia III-A" → "Anatomia III", "Biologia Celular - A" → "Biologia Celular"
+  const nomeDisc = (nome) => nome.replace(/\s*-\s*A\s*$/, "").trim() || nome;
 
   const secoes = [];          // períodos e demais pastas de 1º nível
   const porId = new Map();    // id -> seção | disciplina | item
@@ -58,7 +60,7 @@
     const secao = { tipo: "secao", id: s.id, nome: s.nome, periodo: ehPeriodo(s.nome), num: numPeriodo(s.nome), disciplinas: [], soltos: null, privada: s.privada };
     porId.set("s:" + s.id, secao);
     for (const d of s.pastas) {
-      const disc = { tipo: "disc", id: d.id, nome: d.nome, secao, itens: [], privada: d.privada };
+      const disc = { tipo: "disc", id: d.id, nome: nomeDisc(d.nome), secao, itens: [], privada: d.privada };
       if (!d.privada) coletar(d, disc, secao, "");
       secao.disciplinas.push(disc);
       porId.set("d:" + d.id, disc);
