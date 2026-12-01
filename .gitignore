@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+dados/.cache/
+.claude/settings.local.json
+extras.json.bak

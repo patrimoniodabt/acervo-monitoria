@@ -1,0 +1,10 @@
+{
+  "_como_usar": "Copie este arquivo para extras.json e liste links que NÃO estão na pasta do Drive (YouTube, formulários de outra conta). 'caminho' = [período, disciplina, subpasta opcional], com os nomes iguais aos do Drive.",
+  "itens": [
+    {
+      "caminho": ["3º Período", "Fisiologia VI - A", "2026"],
+      "nome": "Aula de revisão: ciclo cardíaco",
+      "url": "https://www.youtube.com/watch?v=XXXXXXXXXXX"
+    }
+  ]
+}

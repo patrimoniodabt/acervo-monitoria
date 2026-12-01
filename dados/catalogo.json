@@ -1,0 +1,745 @@
+{
+ "atualizado": "2026-12-01T18:54-03:00",
+ "raiz": {
+  "id": "17jDI45ABxpQsr5515MHiAiOn_G42QxLx",
+  "nome": "Acervo",
+  "pastas": [
+   {
+    "id": "1htfNXRpvi-Wl_xcQeH2ZBbhd5KzRiNMq",
+    "nome": "1º Período",
+    "pastas": [
+     {
+      "id": "1Xi-EdbftabOHYl7rtQMDWdjbzXag7ezr",
+      "nome": "Biologia Celular - A",
+      "pastas": [],
+      "arquivos": [],
+      "privada": false
+     },
+     {
+      "id": "1mOGRPYh5C-MTZHL5ELWR9ZXwBgqiko77",
+      "nome": "Bioquímica - A",
+      "pastas": [],
+      "arquivos": [],
+      "privada": false
+     },
+     {
+      "id": "1CTTOsJ_4XlOzQxDxxVo3QVEejdn5kUch",
+      "nome": "Extensão I",
+      "pastas": [],
+      "arquivos": [],
+      "privada": false
+     },
+     {
+      "id": "1W_8k64NSl5OnRGYdEwY0RsvenRF73fTk",
+      "nome": "História da Medicina",
+      "pastas": [],
+      "arquivos": [],
+      "privada": false
+     },
+     {
+      "id": "1ltm24R7aWIs6wMkI52fMWJ34XMLf3Wl1",
+      "nome": "Iniciação Científica I",
+      "pastas": [],
+      "arquivos": [],
+      "privada": false
+     },
+     {
+      "id": "1U2uxTgJWeM2kkP4QqqI0qyiKxNXgJJiq",
+      "nome": "Neurobiologia - A",
+      "pastas": [],
+      "arquivos": [],
+      "privada": false
+     },
+     {
+      "id": "1hVMLh-8ybQN00wXGbMZZzg0a9Tp5kk9H",
+      "nome": "Psicologia Médica I",
+      "pastas": [],
+      "arquivos": [],
+      "privada": false
+     },
+     {
+      "id": "1FzeyJTc767QiWaXVMn0zbgIYPdcncXfP",
+      "nome": "Saúde e Cultura",
+      "pastas": [],
+      "arquivos": [],
+      "privada": false
+     },
+     {
+      "id": "17dOUhQcXnxQ4zNC_k8nqLkFOXrV4_Uwh",
+      "nome": "Trabalho de Campo Supervisionado I-A-A",
+      "pastas": [],
+      "arquivos": [],
+      "privada": false
+     }
+    ],
+    "arquivos": [],
+    "privada": false
+   },
+   {
+    "id": "18lVau95BWqSQehcinnoWCF1H8o87t6ZR",
+    "nome": "2º Período",
+    "pastas": [
+     {
+      "id": "19wEFgCN5uhuFycx8aJEl4NtcbkkmqNrw",
+      "nome": "Anatomia III-A",
+      "pastas": [],
+      "arquivos": [],
+      "privada": false
+     },
+     {
+      "id": "1C4-SIizliY8aVAoHjgDUUeEpMSwnq9vd",
+      "nome": "Educação e Comunicação em Saúde",
+      "pastas": [],
+      "arquivos": [],
+      "privada": false
+     },
+     {
+      "id": "1HrjxwveFvlbFRdtswsyzUDkQIvukBHHh",
+      "nome": "Embriologia Básica I-A",
+      "pastas": [],
+      "arquivos": [],
+      "privada": false
+     },
+     {
+      "id": "1ZteI1mxvWj6w9lIcz8bLnfxEC3vJ3L1Q",
+      "nome": "Epidemiologia I-A",
+      "pastas": [
+       {
+        "id": "1AZUjUPv4TK5sXQgbuR7LIdE7mdrGlNX2",
+        "nome": "2025",
+        "pastas": [],
+        "arquivos": [
+         {
+          "id": "1h3eNbRcrza7ltkKIttYtBn7yERMbOUfb",
+          "nome": "Estatística Simplificada - Filipe Giordano Valerio - Filipe Giordano Valério",
+          "arquivo": "Estatística Simplificada - Filipe Giordano Valerio - Filipe Giordano Valério.pdf",
+          "tipo": "pdf",
+          "url": "https://drive.google.com/file/d/1h3eNbRcrza7ltkKIttYtBn7yERMbOUfb/view?usp=drive_web",
+          "data": "28 de out."
+         },
+         {
+          "id": "1xB4hsDqo3E8ZZFE9Hh0MIDG2eL-_im8G",
+          "nome": "pt_bph - Bernardo",
+          "arquivo": "pt_bph - Bernardo.pdf",
+          "tipo": "pdf",
+          "url": "https://drive.google.com/file/d/1xB4hsDqo3E8ZZFE9Hh0MIDG2eL-_im8G/view?usp=drive_web",
+          "data": "28 de out."
+         }
+        ],
+        "privada": false
+       },
+       {
+        "id": "1Tr0lZowoZivfFSYNcTFi-o2oK29JR9Tz",
+        "nome": "2026",
+        "pastas": [],
+        "arquivos": [
+         {
+          "id": "12qcD3_kDyGoIaJNYoLGfbQtvG3xksXjJ",
+          "nome": "Manual de Aplicação Prática - Arthur Alves",
+          "arquivo": "Manual de Aplicação Prática - Arthur Alves.pdf",
+          "tipo": "pdf",
+          "url": "https://drive.google.com/file/d/12qcD3_kDyGoIaJNYoLGfbQtvG3xksXjJ/view?usp=drive_web",
+          "data": "3 de nov."
+         }
+        ],
+        "privada": false
+       }
+      ],
+      "arquivos": [],
+      "privada": false
+     },
+     {
+      "id": "1pvcg_baB_uBqDlrvJwo6-EmF62y5Syj5",
+      "nome": "Histologia VI - A",
+      "pastas": [],
+      "arquivos": [],
+      "privada": false
+     },
+     {
+      "id": "1z2XAZpj0fZghwEekgCfR-3a4SjNh6CPJ",
+      "nome": "Imunobiologia - A",
+      "pastas": [],
+      "arquivos": [],
+      "privada": false
+     },
+     {
+      "id": "1XnRBBxxVS1GZEKoKnc4iuCT-Q20yiX3-",
+      "nome": "Primeiros Socorros",
+      "pastas": [],
+      "arquivos": [],
+      "privada": false
+     },
+     {
+      "id": "18olJVV_hmSDhngwWWQUxU5Sc0_iWDwAl",
+      "nome": "Trabalho de Campo Supervisionado I-B-A",
+      "pastas": [],
+      "arquivos": [],
+      "privada": false
+     }
+    ],
+    "arquivos": [],
+    "privada": false
+   },
+   {
+    "id": "1gA9sxy4SDwdcU3gaNRmiOwHeWXBrqec6",
+    "nome": "3º Período",
+    "pastas": [
+     {
+      "id": "1nCgePKYgWX-gVXeHRRmMR3J-Vqodp3bx",
+      "nome": "Fisiologia VI - A",
+      "pastas": [
+       {
+        "id": "1kM97SgmeGs0RT8_tnwnj6S5pJphWW0Ke",
+        "nome": "2026",
+        "pastas": [],
+        "arquivos": [
+         {
+          "id": "1ytt8TKKa-3bcxw7DZ1sa6w3Bi4gogFnotD6zLBhxjpo",
+          "nome": "1 - Arthur Silveira Delphino. Motilidade Gastrointestinal",
+          "arquivo": "1 - Arthur Silveira Delphino. Motilidade Gastrointestinal",
+          "tipo": "form",
+          "url": "https://docs.google.com/forms/d/1ytt8TKKa-3bcxw7DZ1sa6w3Bi4gogFnotD6zLBhxjpo/edit?usp=drive_web",
+          "data": "29 de out."
+         },
+         {
+          "id": "1M2dsHgk7dVrVAIwu-A_u1E6hhwBIiFoh",
+          "nome": "1) Qual das substâncias abaixo apresenta depuração que mais se aproxima da Taxa de Filtração Glomerular (TFG) em condições fisiológicas normais - Arthur Delphino",
+          "arquivo": "1) Qual das substâncias abaixo apresenta depuração que mais se aproxima da Taxa de Filtração Glomerular (TFG) em condições fisiológicas normais - Arthur Delphino.pdf",
+          "tipo": "pdf",
+          "url": "https://drive.google.com/file/d/1M2dsHgk7dVrVAIwu-A_u1E6hhwBIiFoh/view?usp=drive_web",
+          "data": "28 de out."
+         },
+         {
+          "id": "1DeiJJ48PTL8cEzdO129AeRMwGtLVtWLGzt7qOqbmIMI",
+          "nome": "2 - Arthur Silveira Delphino. Secreções do trato gastrointestinal",
+          "arquivo": "2 - Arthur Silveira Delphino. Secreções do trato gastrointestinal",
+          "tipo": "form",
+          "url": "https://docs.google.com/forms/d/1DeiJJ48PTL8cEzdO129AeRMwGtLVtWLGzt7qOqbmIMI/edit?usp=drive_web",
+          "data": "29 de out."
+         },
+         {
+          "id": "1UsygXEaVm13HZFatT3hyYQdWyDPk1ay4UakWXfjAXtE",
+          "nome": "3 - Arthur Silveira Delphino. Pâncreas Exócrino",
+          "arquivo": "3 - Arthur Silveira Delphino. Pâncreas Exócrino",
+          "tipo": "form",
+          "url": "https://docs.google.com/forms/d/1UsygXEaVm13HZFatT3hyYQdWyDPk1ay4UakWXfjAXtE/edit?usp=drive_web",
+          "data": "29 de out."
+         },
+         {
+          "id": "1RkUn5GjTdDlql7G5OkovmqXj0PjpaK8XpqQExFbV3vo",
+          "nome": "5 - Arthur Silveira Delphino. Digestão e absorção de macronutrientes",
+          "arquivo": "5 - Arthur Silveira Delphino. Digestão e absorção de macronutrientes",
+          "tipo": "form",
+          "url": "https://docs.google.com/forms/d/1RkUn5GjTdDlql7G5OkovmqXj0PjpaK8XpqQExFbV3vo/edit?usp=drive_web",
+          "data": "29 de out."
+         },
+         {
+          "id": "1TOGA_hu0H17oMQw2oZF5yye7erlR7MdBl6w-XIKvQ14",
+          "nome": "6 - Arthur Silveira Delphino. Absorção de vitaminas, água e eletrólitos",
+          "arquivo": "6 - Arthur Silveira Delphino. Absorção de vitaminas, água e eletrólitos",
+          "tipo": "form",
+          "url": "https://docs.google.com/forms/d/1TOGA_hu0H17oMQw2oZF5yye7erlR7MdBl6w-XIKvQ14/edit?usp=drive_web",
+          "data": "29 de out."
+         },
+         {
+          "id": "1oUjqe7RsG1qW--yjLEf1sJBhMM-MDdb1",
+          "nome": "Bulhas & Sopros - Arthur Delphino",
+          "arquivo": "Bulhas & Sopros - Arthur Delphino.mov",
+          "tipo": "video",
+          "url": "https://drive.google.com/file/d/1oUjqe7RsG1qW--yjLEf1sJBhMM-MDdb1/view?usp=drive_web",
+          "data": "29 de out."
+         },
+         {
+          "id": "1XaQ0lOQ1PGBk26yWNmwbey_lUbLk8Tca",
+          "nome": "Gabarito comentado — Questões de Fisiologia Renal.docx - Arthur Delphino",
+          "arquivo": "Gabarito comentado — Questões de Fisiologia Renal.docx - Arthur Delphino.PDF",
+          "tipo": "pdf",
+          "url": "https://drive.google.com/file/d/1XaQ0lOQ1PGBk26yWNmwbey_lUbLk8Tca/view?usp=drive_web",
+          "data": "28 de out."
+         },
+         {
+          "id": "18Owea44P_qFBhkdN6GmmfjWTI-6cfD4B",
+          "nome": "Monitoria - Fisiologia VI (Cardiovascular e Respiratório) - Arthur Delphino",
+          "arquivo": "Monitoria - Fisiologia VI (Cardiovascular e Respiratório) - Arthur Delphino.pdf",
+          "tipo": "pdf",
+          "url": "https://drive.google.com/file/d/18Owea44P_qFBhkdN6GmmfjWTI-6cfD4B/view?usp=drive_web",
+          "data": "28 de out."
+         },
+         {
+          "id": "1weXLvP7ilxdQb5_CLdfx4sfJJnhCcun9",
+          "nome": "Monitoria - Fisiologia VI - SegundaFeira - Arthur Delphino",
+          "arquivo": "Monitoria - Fisiologia VI - SegundaFeira - Arthur Delphino.pdf",
+          "tipo": "pdf",
+          "url": "https://drive.google.com/file/d/1weXLvP7ilxdQb5_CLdfx4sfJJnhCcun9/view?usp=drive_web",
+          "data": "28 de out."
+         },
+         {
+          "id": "1uvf3ZMuImdOBU8RUEb0tSOTtg6U3xJxjJeegN48muLc",
+          "nome": "Revisão - Filtração e Controle do Fluxo Sanguíneo Renal - Arthur Silveira Delphino",
+          "arquivo": "Revisão - Filtração e Controle do Fluxo Sanguíneo Renal - Arthur Silveira Delphino",
+          "tipo": "form",
+          "url": "https://docs.google.com/forms/d/1uvf3ZMuImdOBU8RUEb0tSOTtg6U3xJxjJeegN48muLc/edit?usp=drive_web",
+          "data": "29 de out."
+         },
+         {
+          "id": "1Nwa9ATeaDbtJYuCJ3mW5B5DjGIdsl9VsakvrP4H3EgI",
+          "nome": "Revisão - Função Tubular  - Arthur Silveira Delphino",
+          "arquivo": "Revisão - Função Tubular  - Arthur Silveira Delphino",
+          "tipo": "form",
+          "url": "https://docs.google.com/forms/d/1Nwa9ATeaDbtJYuCJ3mW5B5DjGIdsl9VsakvrP4H3EgI/edit?usp=drive_web",
+          "data": "29 de out."
+         },
+         {
+          "id": "1QBMYXDHqfxI3IGXP4WNsP9njWUA2xKuPoPWYhUYl8t8",
+          "nome": "Revisão Ciclo Cardíaco + Eletrofisio - Arthur Silveira Delphino.",
+          "arquivo": "Revisão Ciclo Cardíaco + Eletrofisio - Arthur Silveira Delphino.",
+          "tipo": "form",
+          "url": "https://docs.google.com/forms/d/1QBMYXDHqfxI3IGXP4WNsP9njWUA2xKuPoPWYhUYl8t8/edit?usp=drive_web",
+          "data": "29 de out."
+         },
+         {
+          "id": "1b_DRpRR0BrVnfIOLcqgD8pYvXMV6FUFDNSYmKFH9Dng",
+          "nome": "Revisão de Controle da PA - Arthur Silveira Delphino",
+          "arquivo": "Revisão de Controle da PA - Arthur Silveira Delphino",
+          "tipo": "form",
+          "url": "https://docs.google.com/forms/d/1b_DRpRR0BrVnfIOLcqgD8pYvXMV6FUFDNSYmKFH9Dng/edit?usp=drive_web",
+          "data": "29 de out."
+         },
+         {
+          "id": "1JrJd_-wEmpO6WUo1fk4dGmcPzqYu1yYOjslzrIuTJrw",
+          "nome": "Revisão de Hemodinâmica - Arthur Silveira Delphino",
+          "arquivo": "Revisão de Hemodinâmica - Arthur Silveira Delphino",
+          "tipo": "form",
+          "url": "https://docs.google.com/forms/d/1JrJd_-wEmpO6WUo1fk4dGmcPzqYu1yYOjslzrIuTJrw/edit?usp=drive_web",
+          "data": "29 de out."
+         },
+         {
+          "id": "1DHULoqWognVFAHX3u23kn5T1i_UUNmf13Yk-NEW2PgU",
+          "nome": "Revisão Fisiologia Respiratória - Arthur Silveira Delphino",
+          "arquivo": "Revisão Fisiologia Respiratória - Arthur Silveira Delphino",
+          "tipo": "form",
+          "url": "https://docs.google.com/forms/d/1DHULoqWognVFAHX3u23kn5T1i_UUNmf13Yk-NEW2PgU/edit?usp=drive_web",
+          "data": "29 de out."
+         },
+         {
+          "id": "1hwDOlbOxH2cDNpfQppdXYLSB0nWuiA6t3geEkBVFhY4",
+          "nome": "Revisão: Microvascularização e Edemas - Arthur Silveira Delphino",
+          "arquivo": "Revisão: Microvascularização e Edemas - Arthur Silveira Delphino",
+          "tipo": "form",
+          "url": "https://docs.google.com/forms/d/1hwDOlbOxH2cDNpfQppdXYLSB0nWuiA6t3geEkBVFhY4/edit?usp=drive_web",
+          "data": "29 de out."
+         }
+        ],
+        "privada": false
+       }
+      ],
+      "arquivos": [],
+      "privada": false
+     },
+     {
+      "id": "1907vM5Uv0XE7jYSIm-aALZRzyEYPH7eJ",
+      "nome": "Genética Médica - A",
+      "pastas": [],
+      "arquivos": [],
+      "privada": false
+     },
+     {
+      "id": "1IGbHqGzsJIPMmt9v6_CBvcatRk_vioBR",
+      "nome": "Mecanismos de Agressão e Defesa I-A",
+      "pastas": [],
+      "arquivos": [],
+      "privada": false
+     },
+     {
+      "id": "1-BNWogrpmQ67xZK9DTJ025MDc0Hv9ztC",
+      "nome": "Morfologia II - A",
+      "pastas": [],
+      "arquivos": [],
+      "privada": false
+     },
+     {
+      "id": "1cK1n6LsTaoH4tGXSbYtrxa8gMuLaRtBl",
+      "nome": "Planejamento e Gerência em Saúde I-A",
+      "pastas": [],
+      "arquivos": [],
+      "privada": false
+     },
+     {
+      "id": "1ifYO0S3Bif9fvuFfLGiZPknzJaQ5u-7C",
+      "nome": "Trabalho de Campo Supervisionado II-E-A",
+      "pastas": [],
+      "arquivos": [],
+      "privada": false
+     }
+    ],
+    "arquivos": [],
+    "privada": false
+   },
+   {
+    "id": "1exeoLJnc3CtuoU6zeDy_R4zE9vYYrw4q",
+    "nome": "4º Período",
+    "pastas": [
+     {
+      "id": "1PFbbQ3r5SLurojoo6DlhXTC3JveiZlNA",
+      "nome": "Epidemiologia II-A",
+      "pastas": [],
+      "arquivos": [],
+      "privada": false
+     },
+     {
+      "id": "1kfzaGKk_5RpiIzN_ZWiarKpy4LaNkFCD",
+      "nome": "Fisiologia VII - A",
+      "pastas": [],
+      "arquivos": [],
+      "privada": false
+     },
+     {
+      "id": "1flD6ntNFS_WY0FWSSGtxKv3SPUpBo_9x",
+      "nome": "Fundamentos de Farmacologia Básica e Clínica",
+      "pastas": [],
+      "arquivos": [],
+      "privada": false
+     },
+     {
+      "id": "14XupwRC4gfDZEs8ylQQ96vjd-uGPb-5Y",
+      "nome": "Mecanismos de Agressão e Defesa IV-A",
+      "pastas": [],
+      "arquivos": [],
+      "privada": false
+     },
+     {
+      "id": "1XcTsFYEJ0iwX5nlL3vIZo__bVsPzyXUF",
+      "nome": "Morfologia III",
+      "pastas": [],
+      "arquivos": [],
+      "privada": false
+     },
+     {
+      "id": "1ZnkEyGxpfkvMy8yyUfFqGBxJNF72qrtR",
+      "nome": "Patologia Geral V-A",
+      "pastas": [],
+      "arquivos": [],
+      "privada": false
+     },
+     {
+      "id": "1TwRuGF3xM3GeBtX-F05mGoR3Pa6l0gVv",
+      "nome": "Semiologia",
+      "pastas": [],
+      "arquivos": [],
+      "privada": false
+     },
+     {
+      "id": "1tem2yQgzSbuaBuo60-sy2tZw9_-sh8JY",
+      "nome": "Trabalho de Campo Supervisionado II-D-A",
+      "pastas": [],
+      "arquivos": [],
+      "privada": false
+     },
+     {
+      "id": "1pqpputgWUeOu8JhfFPLowwg94Uq7kRJO",
+      "nome": "Técnicas Operatórias",
+      "pastas": [],
+      "arquivos": [],
+      "privada": false
+     }
+    ],
+    "arquivos": [],
+    "privada": false
+   },
+   {
+    "id": "1idbCZXdT5SG9O4_WwSdNuyPFEwZMQCHZ",
+    "nome": "5º Período",
+    "pastas": [
+     {
+      "id": "1IoVaedpxhyn4g8W-thLM4bQ5p8phKWnF",
+      "nome": "Medicina - Conhecimento e Cuidado",
+      "pastas": [],
+      "arquivos": [],
+      "privada": false
+     },
+     {
+      "id": "1K0xH1a0BKBZxcp1J6ZJ-Dmw8qQnZhu6O",
+      "nome": "Medicina Integral da Criança e Adolescente V - A",
+      "pastas": [],
+      "arquivos": [],
+      "privada": false
+     },
+     {
+      "id": "1B3f11DiEU2PpPv6uVRB_Xx0TdF2IGW_q",
+      "nome": "Medicina Integral do Adulto e Idoso I - A",
+      "pastas": [],
+      "arquivos": [],
+      "privada": false
+     },
+     {
+      "id": "1i8lUEDNia03q8xRlCfWgKJYlBwv6UUrD",
+      "nome": "Planejamento e Gerência em Saúde II-A",
+      "pastas": [],
+      "arquivos": [],
+      "privada": false
+     },
+     {
+      "id": "1TioDvK0vh63hNr3NLB1YdwSVI_aN4DTz",
+      "nome": "Psicologia Médica II",
+      "pastas": [
+       {
+        "id": "1v9UzeVMGbeRbskP5I_9NZ7NZXjBUozyY",
+        "nome": "2025",
+        "pastas": [],
+        "arquivos": [
+         {
+          "id": "19JmWSfg3eXnQwM2CR4Lf_ZeIdu51D5zt",
+          "nome": "tipos - Ana Clara",
+          "arquivo": "tipos - Ana Clara.png",
+          "tipo": "imagem",
+          "url": "https://drive.google.com/file/d/19JmWSfg3eXnQwM2CR4Lf_ZeIdu51D5zt/view?usp=drive_web",
+          "data": "28 de out."
+         }
+        ],
+        "privada": false
+       }
+      ],
+      "arquivos": [],
+      "privada": false
+     },
+     {
+      "id": "1wPntoHuwUicW08KXqg2N9-bC4j6y6L14",
+      "nome": "Trabalho de Campo Supervisionado III A - A",
+      "pastas": [],
+      "arquivos": [],
+      "privada": false
+     }
+    ],
+    "arquivos": [],
+    "privada": false
+   },
+   {
+    "id": "1Z6hXgwK4wEdHe7KdDCBC_NDRW9lvVa6b",
+    "nome": "6º Período",
+    "pastas": [
+     {
+      "id": "1K27jrBXQYMOKElolNpoUKs7Vt_9Hq7oY",
+      "nome": "Epidemiologia III-A",
+      "pastas": [],
+      "arquivos": [],
+      "privada": false
+     },
+     {
+      "id": "1-heFWZEpv2V-kkTeP3Aw1Pz_dzGEE-EE",
+      "nome": "Medicina Integral da Criança e Adolescente II-A",
+      "pastas": [],
+      "arquivos": [],
+      "privada": false
+     },
+     {
+      "id": "1ZJSptMAW9cbluxzSBsxv8cpDvc2-ADDI",
+      "nome": "Medicina Integral do Adulto e Idoso II-A",
+      "pastas": [],
+      "arquivos": [],
+      "privada": false
+     },
+     {
+      "id": "1bk0osY2Ya7CX45bNXvweA90OF_lywIok",
+      "nome": "Trabalho de Campo Supervisionado III B - A",
+      "pastas": [],
+      "arquivos": [],
+      "privada": false
+     }
+    ],
+    "arquivos": [],
+    "privada": false
+   },
+   {
+    "id": "1CokpS6AARmLxKYpmF-g2PjWSgi2CmopQ",
+    "nome": "7º Período",
+    "pastas": [
+     {
+      "id": "1pNFbdD8KVY4WypM-173MzddYXPzWef3a",
+      "nome": "Medicina Integral da Criança e do Adolescente III-A",
+      "pastas": [],
+      "arquivos": [],
+      "privada": false
+     },
+     {
+      "id": "1UBNAevoaAo2nS1MPIv8QjlAwIop2KMIt",
+      "nome": "Medicina Integral do Adulto e Idoso III - A",
+      "pastas": [],
+      "arquivos": [],
+      "privada": false
+     },
+     {
+      "id": "1s7KoNLMKr5yG6hLOlx_ah9IruOAY2Pq6",
+      "nome": "Planejamento e Gerência em Saúde III-A",
+      "pastas": [],
+      "arquivos": [],
+      "privada": false
+     },
+     {
+      "id": "1_YSrptiRIzrGRnDl72rNoO6Mq8sxitNG",
+      "nome": "Racionalidades Médicas e Medicina Integrativa",
+      "pastas": [],
+      "arquivos": [],
+      "privada": false
+     },
+     {
+      "id": "1O7iOydzSr8gLCFZF3Gait1dcWJHL7p_o",
+      "nome": "Trabalho de Campo Supervisionado IV A-A",
+      "pastas": [],
+      "arquivos": [],
+      "privada": false
+     }
+    ],
+    "arquivos": [],
+    "privada": false
+   },
+   {
+    "id": "1KYal56yjJux8hga01uF50vj6UeuamUcd",
+    "nome": "8º Período",
+    "pastas": [
+     {
+      "id": "1L-gJb9_NILaZD2cRI32MiKTVnObRNtqe",
+      "nome": "Epidemiologia IV - A",
+      "pastas": [],
+      "arquivos": [],
+      "privada": false
+     },
+     {
+      "id": "1_Ku3d_petrQ1bJqGp4qSWyEyvVbB4L6L",
+      "nome": "Medicina Integral da Criança e do Adolescente IV - A",
+      "pastas": [],
+      "arquivos": [],
+      "privada": false
+     },
+     {
+      "id": "15eVaW4Oxhc5u8VvrnZH19iMMllBGLY7v",
+      "nome": "Medicina Integral do Adulto e do Idoso IV-A",
+      "pastas": [],
+      "arquivos": [],
+      "privada": false
+     },
+     {
+      "id": "1wDCG9AD1oV-XL02jvaiJo-5WMS0ridgP",
+      "nome": "Trabalho de Campo Supervisionado IV B-A",
+      "pastas": [],
+      "arquivos": [],
+      "privada": false
+     },
+     {
+      "id": "1UeaN_z98Hgc0ieuYbb0gzIvFxOObbw3g",
+      "nome": "Trabalho de Conclusão de Curso",
+      "pastas": [],
+      "arquivos": [],
+      "privada": false
+     }
+    ],
+    "arquivos": [],
+    "privada": false
+   },
+   {
+    "id": "12iobJJgyUTS6iLY8c_Mr_YbWu4BMKKhU",
+    "nome": "9º Período",
+    "pastas": [
+     {
+      "id": "1bltkdI0zLT6SAtCxvy9XdIik4IsoLbqT",
+      "nome": "Internato - Atenção Básica em Saúde",
+      "pastas": [],
+      "arquivos": [],
+      "privada": false
+     },
+     {
+      "id": "10_uWFtbKjV56W6D-Wxx9ULeOkToeHrgV",
+      "nome": "Internato - Saúde Mental",
+      "pastas": [],
+      "arquivos": [],
+      "privada": false
+     }
+    ],
+    "arquivos": [],
+    "privada": false
+   },
+   {
+    "id": "1Tc_Q7qDkaeQqls_1nxOfJ_kwsv0NjtBJ",
+    "nome": "10º Período",
+    "pastas": [
+     {
+      "id": "1QUZCntEgFUbDnogUDCK8Zrpanr6roFxl",
+      "nome": "Internato - Cirurgia Geral",
+      "pastas": [],
+      "arquivos": [],
+      "privada": false
+     },
+     {
+      "id": "1t1Xbza3Q3XPAEAvUBfyQShSem_1Z7yi7",
+      "nome": "Internato - Tocoginecologia",
+      "pastas": [],
+      "arquivos": [],
+      "privada": false
+     }
+    ],
+    "arquivos": [],
+    "privada": false
+   },
+   {
+    "id": "1sgWXRpvNmCc__1tFv9Pf5jwYuZDsIl6s",
+    "nome": "11º Período",
+    "pastas": [
+     {
+      "id": "1vGWpd6nXwXATNK3LVNvkR_HDxTMYXEIV",
+      "nome": "Internato - Clínica Médica",
+      "pastas": [],
+      "arquivos": [],
+      "privada": false
+     },
+     {
+      "id": "1maJnR7j07qR5Vp6cyzE-TfaEZlMq5QtV",
+      "nome": "Internato - Pediatria",
+      "pastas": [],
+      "arquivos": [],
+      "privada": false
+     }
+    ],
+    "arquivos": [],
+    "privada": false
+   },
+   {
+    "id": "1rJPg88eVqiuRiDo8UFuWknAy3WjXW5aH",
+    "nome": "12º Período",
+    "pastas": [
+     {
+      "id": "1HCdJzYuqSOSejGn2pEEe6D72KHVZAJGa",
+      "nome": "Internato Eletivo",
+      "pastas": [],
+      "arquivos": [],
+      "privada": false
+     }
+    ],
+    "arquivos": [],
+    "privada": false
+   },
+   {
+    "id": "1WdKh2Z0GQKstmTvSrL90-rzZcdVIZvTz",
+    "nome": "Resumos de Veteranos",
+    "pastas": [
+     {
+      "id": "1Xnebd7ETD8tK-KE_lM0EUM3RMCXYeAoY",
+      "nome": "May UFF",
+      "pastas": [],
+      "arquivos": [],
+      "privada": true
+     },
+     {
+      "id": "1ptEEmIH4anI4u7N9UTLw7Zdi0tpxvq8X",
+      "nome": "Med UFF by Gabi (@medfit.bygabi)",
+      "pastas": [],
+      "arquivos": [],
+      "privada": true
+     }
+    ],
+    "arquivos": [],
+    "privada": false
+   }
+  ],
+  "arquivos": [],
+  "privada": false
+ }
+}
