@@ -5,7 +5,7 @@ Site estático (`site/`) que mostra o material da pasta pública do Google Drive
 
 ## Quando o usuário pedir para atualizar o acervo
 
-O site está no GitHub Pages (repositório `acervo-monitoria`) e o workflow `.github/workflows/publicar.yml` já lê o Drive sozinho todo dia às 6 h. Quando o usuário pedir na hora:
+O site está em https://patrimoniodabt.github.io/acervo-monitoria/ (repositório `patrimoniodabt/acervo-monitoria`; no `gh`, use `gh auth switch -u patrimoniodabt` antes de dar push) e o workflow `.github/workflows/publicar.yml` já lê o Drive sozinho todo dia às 6 h. Quando o usuário pedir na hora:
 
 1. `git pull` (o robô pode ter feito commits de atualização).
 2. Rode `python atualizar.py` (lê o Drive sem login; só regrava `site/dados.js` e `dados/catalogo.json` se algo mudou).
