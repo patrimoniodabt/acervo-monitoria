@@ -3,6 +3,10 @@
 Site estático (`site/`) que mostra o material da pasta pública do Google Drive
 `17jDI45ABxpQsr5515MHiAiOn_G42QxLx` (Período → Disciplina → ano → arquivos).
 
+## Acesso ao Google Drive (regra do usuário)
+
+O Claude só pode ler **os nomes das pastas e dos arquivos** do Drive (a listagem que o `atualizar.py` faz). Nunca abrir, baixar, ler ou fazer captura de tela do conteúdo dos arquivos, nem conferir os embeds abrindo o arquivo. Vale também para a pasta de livros `1T7WHJOV85FJc1Tsvrb_ukPF5S_jgPjks`, que não deve ganhar área com PDFs no site.
+
 ## Quando o usuário pedir para atualizar o acervo
 
 O site está em https://patrimoniodabt.github.io/acervo-monitoria/ (repositório `patrimoniodabt/acervo-monitoria`; no `gh`, use `gh auth switch -u patrimoniodabt` antes de dar push) e o workflow `.github/workflows/publicar.yml` já lê o Drive sozinho todo dia às 6 h. Quando o usuário pedir na hora:
