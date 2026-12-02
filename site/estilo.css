@@ -59,6 +59,16 @@ mark { background: linear-gradient(transparent 12%, var(--marca) 12%, var(--marc
 .enviar:hover { background: #F7E486; }
 .enviar:focus-visible { outline-color: #fff; }
 .busca input:focus-visible { outline: 3px solid var(--marca); outline-offset: 1px; }
+.livros-link {
+  flex: none; text-decoration: none; font-weight: 650; font-size: .92rem; color: #F2F6F4;
+  border: 1.5px solid rgba(242, 246, 244, .45); border-radius: 999px; padding: .55rem 1rem; white-space: nowrap;
+}
+.livros-link:hover, .livros-link[aria-current="page"] { border-color: var(--marca); color: var(--marca); }
+.campo-livros {
+  width: 100%; max-width: 36rem; margin: .5rem 0 .25rem; font: inherit; font-size: 1rem;
+  padding: .7rem 1rem; border-radius: 999px; border: 1.5px solid var(--tinta-2); background: #fff; color: var(--tinta);
+}
+.campo-livros:focus-visible { outline: 3px solid var(--marca); outline-offset: 1px; }
 
 /* ---------------------------------------------------------------- régua */
 .corpo {
@@ -209,7 +219,8 @@ h3 { font-size: 1rem; font-weight: 650; margin: 1.5rem 0 .5rem; color: var(--tin
 @media (max-width: 760px) {
   .topo { flex-wrap: wrap; gap: .75rem; position: static; }
   .busca { max-width: none; flex-basis: 100%; order: 3; }
-  .enviar { margin-left: auto; padding: .45rem .9rem; font-size: .85rem; }
+  .enviar { padding: .45rem .9rem; font-size: .85rem; }
+  .livros-link { margin-left: auto; padding: .4rem .85rem; font-size: .85rem; }
   .corpo { grid-template-columns: 1fr; }
   .regua {
     position: sticky; top: 0; z-index: 4; background: var(--papel);

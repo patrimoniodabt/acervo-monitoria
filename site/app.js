@@ -299,13 +299,75 @@
       const alvo = semAcento(d.nome + " " + nomeSecao(s));
       if (termos.every((t) => alvo.includes(t))) discs.push(d);
     }
+    const achLivros = achaLivros(termos);
     return `${trilha([["Início", "#/"], ["Busca"]])}
       <h1>Busca por “${esc(q)}”</h1>
       ${discs.length ? `<h2>Disciplinas</h2><ul class="disciplinas">${discs.map((d) => linhaDisc(d, true)).join("")}</ul>` : ""}
+      ${achLivros.length ? `<h2>Livros</h2><ul class="itens">${achLivros.map((l) => linhaLivro(l, termos)).join("")}</ul>` : ""}
       <h2>Materiais</h2>
       ${achados.length ? `<ul class="itens">${achados.map((it) => linhaItem(it, termos)).join("")}</ul>`
         : '<div class="vazio"><p>Nenhum material com esses termos.</p><p>Tente uma palavra só, o nome da disciplina ou o nome do monitor.</p></div>'}`;
   }
+
+  /* ------------------------------------------------------------ livros
+     Só nome, pasta e link do Drive: o site não abre nem mostra o conteúdo. */
+  const livros = (window.LIVROS && window.LIVROS.livros) || [];
+  const pastasLivros = [...new Set(livros.map((l) => l.pasta).filter(Boolean))].sort(natural);
+  let pastaLivro = "todas";
+
+  function achaLivros(termos) {
+    return livros.filter((l) => {
+      const alvo = semAcento(l.nome + " " + l.pasta);
+      return termos.every((t) => alvo.includes(t));
+    });
+  }
+
+  function linhaLivro(l, termos) {
+    const ico = l.pastaPrivada ? ICONES.pasta : ICONES.pdf;
+    const nome = termos && termos.length ? destacar(l.nome, termos) : esc(l.nome);
+    return `<li class="item"><a href="${esc(l.url)}" target="_blank" rel="noopener">
+      <span class="ico">${ico}</span>
+      <span><span class="tit">${nome}</span><br><span class="meta">${esc(l.pasta || "Livros")}</span></span>
+      <span class="acao">Abrir no Drive ↗</span></a></li>`;
+  }
+
+  function listaLivros(q) {
+    const termos = semAcento(q).split(/\s+/).filter(Boolean);
+    const achados = achaLivros(termos).filter((l) => pastaLivro === "todas" || l.pasta === pastaLivro);
+    const n = achados.length;
+    return `<p class="meta" aria-live="polite">${n} ${n === 1 ? "arquivo" : "arquivos"}</p>` +
+      (n ? `<ul class="itens">${achados.map((l) => linhaLivro(l, termos)).join("")}</ul>`
+        : '<div class="vazio"><p>Nenhum livro com esses termos.</p><p>Tente uma palavra só, o autor ou a matéria.</p></div>');
+  }
+
+  function telaLivros() {
+    document.title = "Livros · Acervo da Monitoria";
+    if (!livros.length) return `${trilha([["Início", "#/"], ["Livros"]])}<h1>Livros</h1><div class="vazio"><p>A lista de livros ainda não foi gerada.</p></div>`;
+    const filtros = `<div class="filtros" role="group" aria-label="Filtrar por matéria">
+      <button type="button" data-pasta="todas" aria-pressed="${pastaLivro === "todas"}">Todas (${livros.length})</button>
+      ${pastasLivros.map((p) => `<button type="button" data-pasta="${esc(p)}" aria-pressed="${pastaLivro === p}">${esc(p)} (${livros.filter((l) => l.pasta === p).length})</button>`).join("")}
+    </div>`;
+    return `${trilha([["Início", "#/"], ["Livros"]])}
+      <h1>Livros</h1>
+      <p class="lead">Pesquise pelo nome do livro, autor ou matéria. Os arquivos abrem no Google Drive.</p>
+      <label for="campo-livros" class="sr">Pesquisar livros</label>
+      <input id="campo-livros" class="campo-livros" type="search" placeholder="Ex.: Guyton, Netter, farmacologia" autocomplete="off">
+      ${filtros}
+      <div id="lista-livros">${listaLivros("")}</div>
+      <p class="meta"><a href="${esc(window.LIVROS.pasta)}" target="_blank" rel="noopener">Abrir a pasta inteira no Drive ↗</a></p>`;
+  }
+
+  main.addEventListener("input", (e) => {
+    if (e.target.id !== "campo-livros") return;
+    document.getElementById("lista-livros").innerHTML = listaLivros(e.target.value);
+  });
+  main.addEventListener("click", (e) => {
+    const b = e.target.closest("[data-pasta]");
+    if (!b) return;
+    pastaLivro = b.dataset.pasta;
+    main.querySelectorAll("[data-pasta]").forEach((x) => x.setAttribute("aria-pressed", x === b));
+    document.getElementById("lista-livros").innerHTML = listaLivros(document.getElementById("campo-livros").value);
+  });
 
   function telaNaoAchou() {
     return `<div class="vazio"><p>Este link não leva a nenhum material do acervo. Ele pode ter sido removido ou renomeado no Drive.</p><p><a href="#/">Voltar ao início</a></p></div>`;
@@ -322,12 +384,15 @@
     else if (r === "d" && porId.has("d:" + arg)) { const d = porId.get("d:" + arg); secaoAtual = d.secao; html = telaDisc(d); }
     else if (r === "v" && porId.has("v:" + arg)) { const it = porId.get("v:" + arg); secaoAtual = it.secao; html = telaItem(it); }
     else if (r === "busca" && arg.trim()) { html = telaBusca(arg.trim()); }
+    else if (r === "livros") { html = telaLivros(); }
     else html = telaNaoAchou();
     if (r !== "busca" && document.activeElement !== campoBusca) campoBusca.value = "";
     if (r !== "d") filtroAtual = "todos";
     main.innerHTML = html;
     main.classList.remove("entra"); void main.offsetWidth; main.classList.add("entra");
     montarRegua(secaoAtual);
+    const ll = document.querySelector(".livros-link");
+    if (ll) { if (r === "livros") ll.setAttribute("aria-current", "page"); else ll.removeAttribute("aria-current"); }
     if (r !== "busca") { window.scrollTo(0, 0); main.focus({ preventScroll: true }); }
   }
 

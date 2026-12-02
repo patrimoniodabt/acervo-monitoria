@@ -22,9 +22,13 @@ from html.parser import HTMLParser
 from pathlib import Path
 
 RAIZ_ID = "17jDI45ABxpQsr5515MHiAiOn_G42QxLx"
+# pasta de livros: só nomes e links (nunca abrir/baixar o conteúdo)
+LIVROS_ID = "1T7WHJOV85FJc1Tsvrb_ukPF5S_jgPjks"
 AQUI = Path(__file__).resolve().parent
 SAIDA_JS = AQUI / "site" / "dados.js"
 SAIDA_JSON = AQUI / "dados" / "catalogo.json"
+LIVROS_JS = AQUI / "site" / "livros.js"
+LIVROS_JSON = AQUI / "dados" / "livros.json"
 EXTRAS = AQUI / "extras.json"
 URL_PASTA = "https://drive.google.com/embeddedfolderview?id={id}&hl=pt-BR"
 EM_ACTIONS = bool(__import__("os").environ.get("GITHUB_ACTIONS"))
@@ -264,6 +268,40 @@ def achatar(no: dict, caminho=()) -> dict[str, tuple]:
     return out
 
 
+def lista_livros(no: dict, caminho=()) -> list[dict]:
+    """Achata a pasta de livros em {nome, pasta, url}. Só nomes e links do Drive."""
+    out = []
+    for a in no["arquivos"]:
+        url = a["url"] or (f"https://drive.google.com/file/d/{a['id']}/view" if a["id"] else "")
+        out.append({"nome": a["nome"], "pasta": " / ".join(caminho), "url": url})
+    for p in no["pastas"]:
+        if p.get("privada"):
+            out.append({"nome": p["nome"], "pasta": " / ".join(caminho), "url": f"https://drive.google.com/drive/folders/{p['id']}", "pastaPrivada": True})
+        else:
+            out.extend(lista_livros(p, caminho + (p["nome"],)))
+    return out
+
+
+def atualizar_livros():
+    print("\nLendo os nomes da pasta de livros…")
+    try:
+        raiz = percorrer(LIVROS_ID)
+    except PastaPrivada:
+        print("AVISO: a pasta de livros pede login; a busca de livros não foi atualizada.")
+        return
+    raiz.pop("_privadas")
+    ordenar(raiz)
+    livros = lista_livros(raiz)
+    dados = {"pasta": f"https://drive.google.com/drive/folders/{LIVROS_ID}", "livros": livros}
+    antigo = json.loads(LIVROS_JSON.read_text(encoding="utf-8")) if LIVROS_JSON.exists() else None
+    if antigo != dados or not LIVROS_JS.exists():
+        LIVROS_JSON.write_text(json.dumps(dados, ensure_ascii=False, indent=1), encoding="utf-8")
+        LIVROS_JS.write_text("window.LIVROS = " + json.dumps(dados, ensure_ascii=False) + ";\n", encoding="utf-8")
+        print(f"Livros: {len(livros)} arquivos (gravado em {LIVROS_JS.relative_to(AQUI)})")
+    else:
+        print(f"Livros: {len(livros)} arquivos, sem alteração.")
+
+
 def main():
     so_arvore = "--arvore" in sys.argv
     print("Lendo a pasta do Google Drive…")
@@ -315,6 +353,7 @@ def main():
                     print(f"  + [{tipo}] {cam} / {nome}" if titulo == "Novos" else f"  - [{tipo}] {cam} / {nome}")
     if raiz_antiga != raiz:
         print(f"\nGravado: {SAIDA_JS.relative_to(AQUI)} e {SAIDA_JSON.relative_to(AQUI)}")
+    atualizar_livros()
 
 
 if __name__ == "__main__":
