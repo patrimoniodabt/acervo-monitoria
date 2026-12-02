@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-01T18:54-03:00",
+ "atualizado": "2026-12-01T23:35-03:00",
  "raiz": {
   "id": "17jDI45ABxpQsr5515MHiAiOn_G42QxLx",
   "nome": "Acervo",
@@ -711,28 +711,6 @@
       "pastas": [],
       "arquivos": [],
       "privada": false
-     }
-    ],
-    "arquivos": [],
-    "privada": false
-   },
-   {
-    "id": "1WdKh2Z0GQKstmTvSrL90-rzZcdVIZvTz",
-    "nome": "Resumos de Veteranos",
-    "pastas": [
-     {
-      "id": "1Xnebd7ETD8tK-KE_lM0EUM3RMCXYeAoY",
-      "nome": "May UFF",
-      "pastas": [],
-      "arquivos": [],
-      "privada": true
-     },
-     {
-      "id": "1ptEEmIH4anI4u7N9UTLw7Zdi0tpxvq8X",
-      "nome": "Med UFF by Gabi (@medfit.bygabi)",
-      "pastas": [],
-      "arquivos": [],
-      "privada": true
      }
     ],
     "arquivos": [],

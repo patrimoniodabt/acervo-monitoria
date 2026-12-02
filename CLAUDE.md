@@ -7,6 +7,8 @@ Site estático (`site/`) que mostra o material da pasta pública do Google Drive
 
 Na **pasta de livros** (`1T7WHJOV85FJc1Tsvrb_ukPF5S_jgPjks`) o Claude só pode ler **os nomes das pastas e dos arquivos**: nunca abrir, baixar, ler ou fazer captura de tela do conteúdo. Ela não ganha área com PDFs no site. A pasta da monitoria não tem essa restrição.
 
+A pasta "Resumos de Veteranos" fica fora do site (`FORA_DO_SITE` em `atualizar.py`), a pedido do usuário.
+
 ## Quando o usuário pedir para atualizar o acervo
 
 O site está em https://patrimoniodabt.github.io/acervo-monitoria/ (repositório `patrimoniodabt/acervo-monitoria`; no `gh`, use `gh auth switch -u patrimoniodabt` antes de dar push) e o workflow `.github/workflows/publicar.yml` já lê o Drive sozinho todo dia às 6 h. Quando o usuário pedir na hora:

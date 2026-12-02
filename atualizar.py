@@ -24,6 +24,8 @@ from pathlib import Path
 RAIZ_ID = "17jDI45ABxpQsr5515MHiAiOn_G42QxLx"
 # pasta de livros: só nomes e links (nunca abrir/baixar o conteúdo)
 LIVROS_ID = "1T7WHJOV85FJc1Tsvrb_ukPF5S_jgPjks"
+# pastas da raiz do acervo que não entram no site (pedido do usuário)
+FORA_DO_SITE = {"Resumos de Veteranos"}
 AQUI = Path(__file__).resolve().parent
 SAIDA_JS = AQUI / "site" / "dados.js"
 SAIDA_JSON = AQUI / "dados" / "catalogo.json"
@@ -188,6 +190,8 @@ def percorrer(raiz_id: str) -> dict:
                 for it in itens:
                     tipo, ident = classificar(it["href"], it["titulo"], it["icone"])
                     if tipo == "pasta":
+                        if no is raiz and it["titulo"].strip() in FORA_DO_SITE:
+                            continue
                         if ident in pendentes:
                             continue
                         filho = {"id": ident, "nome": it["titulo"], "pastas": [], "arquivos": [], "privada": False}
